@@ -978,3 +978,125 @@ footer {
   .cycle { font-size: 11px; }
   .cycle span { padding: 0.35rem 0.7rem; }
 }
+
+/* =========================================================
+   PAGES THÉMATIQUES (TDAH, TSA, AuTDAH, EQ-i, narratif, relation)
+   Violet clair partout où il y a du texte : lisible sur fond nuit
+   ========================================================= */
+.topic-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.topic-card {
+  display: block;
+  background: var(--white08);
+  border: 1px solid var(--white15);
+  border-radius: var(--radius-sm);
+  padding: 1.375rem 1.5rem;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+.topic-card:hover { border-color: var(--coral-light); background: rgba(107, 63, 160, 0.14); }
+.topic-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--white);
+  margin-bottom: 0.4rem;
+}
+.topic-card p { font-size: 14px; line-height: 1.6; color: var(--white70); }
+.pillar-link {
+  display: inline-block;
+  margin-top: 1rem;
+  font-size: 14px;
+  color: #B794E0;
+  border-bottom: 1px solid currentColor;
+}
+.pillar-link:hover { color: var(--white); }
+.testimonials-note { font-size: 13px; color: var(--white70); margin-top: 1rem; }
+
+.article { padding: 3.5rem 0 4.5rem; }
+.article .container { max-width: 768px; }
+.article .eyebrow { color: #B794E0; }
+.article-hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(30px, 5.4vw, 46px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+  margin-bottom: 1.75rem;
+}
+.article p, .article li { font-size: 17px; line-height: 1.75; color: rgba(255, 255, 255, 0.82); }
+.article-hero > p:not(.eyebrow):not(.micro) { font-size: 18px; margin-bottom: 1.1rem; }
+.article .eyebrow { font-size: 12px; line-height: 1.5; }
+.article .micro { font-size: 13px; color: var(--white70); }
+.article-hero .btn-group { margin-top: 2rem; }
+.article .btn-secondary { color: #C9B0EA; border-color: var(--coral-light); }
+.article .btn-secondary:hover { color: var(--white); }
+.article-body h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(23px, 3.6vw, 30px);
+  font-weight: 700;
+  line-height: 1.25;
+  text-wrap: balance;
+  margin: 3.5rem 0 1.1rem;
+}
+.article-body > p, .article-about p { margin-bottom: 1.1rem; }
+.article-body strong { color: var(--white); font-weight: 600; }
+.article-body a:not(.btn) {
+  color: #C9B0EA;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.article-body a:not(.btn):hover { color: var(--white); }
+.article-body ul, .article-body ol { padding-left: 1.4rem; margin: 0.5rem 0 1.4rem; }
+.article-body li { margin-bottom: 0.7rem; padding-left: 0.3rem; }
+.article-body li::marker { color: var(--gold); }
+.article-body table { width: 100%; border-collapse: collapse; margin: 1.5rem 0 1.75rem; }
+.article-body th {
+  text-align: left;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--gold);
+  padding: 0 1rem 0.7rem 0;
+}
+.article-body td {
+  vertical-align: top;
+  font-size: 15px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.82);
+  padding: 0.9rem 1rem 0.9rem 0;
+  border-top: 1px solid var(--white15);
+}
+.article-body td:first-child { color: var(--white); font-weight: 600; }
+.article .testimonial { margin: 1.75rem 0; }
+.article .testimonial-quote { font-size: 16px; }
+.article .testimonial-author { color: #C9B0EA; }
+.article .faq-item summary { font-size: 16px; }
+.article .faq-item summary::after { color: #C9B0EA; }
+.article .faq-answer p { font-size: 16px; }
+.article-about { display: grid; grid-template-columns: 150px 1fr; gap: 1.75rem; align-items: start; }
+.article-about img { width: 150px; height: 190px; object-fit: cover; border-radius: var(--radius-sm); }
+.article .final-cta { margin-top: 4rem; }
+.article .final-cta p { margin-bottom: 1.5rem; }
+.article-related { margin-top: 4rem; }
+.article-related > h2 { font-family: 'Playfair Display', serif; font-size: 22px; margin-bottom: 1.1rem; }
+.article .topic-card p { font-size: 14px; line-height: 1.6; }
+.article-notes { margin-top: 2.5rem; }
+.article-notes p { font-size: 13px; color: var(--white70); }
+
+@media (max-width: 1024px) { .topic-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) {
+  .topic-grid { grid-template-columns: 1fr; }
+  .article { padding-top: 2.25rem; }
+  .article-about { grid-template-columns: 1fr; }
+  .article-body thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .article-body tr { display: block; border-top: 1px solid var(--white15); padding: 1rem 0; }
+  .article-body td { display: block; border: 0; padding: 0 0 0.35rem; }
+  .article-body td:not(:first-child)::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 12px;
+    color: var(--gold);
+    margin-top: 0.35rem;
+  }
+}
