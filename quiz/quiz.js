@@ -347,7 +347,7 @@ function renderResult() {
     <button type="button" class="btn-retry" id="btn-retry">${escapeHtml(INTERFACE.restart_button)}</button>
 
     <div class="cta-block">
-      <div class="cta-photo-placeholder" aria-label="Photo de Jennifer Perrault"></div>
+      <img class="cta-photo" src="/assets/img/jennifer-carre.jpg" alt="Jennifer Perrault, coach" width="140" height="140" />
       <p class="cta-title">${escapeHtml(INTERFACE.cta_title)}</p>
       <p class="cta-text">${INTERFACE.cta_text_html}</p>
       <a href="${INTERFACE.calendly_url}" target="_blank" rel="noopener" class="btn-cta">${escapeHtml(INTERFACE.cta_button)}</a>

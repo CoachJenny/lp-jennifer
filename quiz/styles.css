@@ -570,25 +570,12 @@ body::after {
   text-align: center;
 }
 
-.cta-photo-placeholder {
-  display: flex;
-  align-items: center;
-  justify-content: center;
+.cta-photo {
+  display: block;
   width: 140px;
   height: 140px;
   margin: 0 auto 1.25rem;
   border-radius: var(--radius-sm);
-  background: var(--white08);
-  border: 1px dashed var(--white15);
-  font-family: 'Inter', sans-serif;
-  font-size: 12px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--white40);
-}
-
-.cta-photo-placeholder::before {
-  content: 'Photo Jennifer';
 }
 
 .cta-title {
