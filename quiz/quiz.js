@@ -413,8 +413,9 @@ function init() {
   const gScreen = document.getElementById('screen-gate');
   gScreen.querySelector('.logo').textContent = INTERFACE.header;
 
+  // L'écran d'accueil est déjà visible dans le HTML : pas d'animation au chargement
   setupGate();
-  showScreen('welcome', 'right');
+  if (!welcome.classList.contains('is-active')) showScreen('welcome', 'right');
 }
 
 document.addEventListener('DOMContentLoaded', init);
