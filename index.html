@@ -31,7 +31,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
 
-<link rel="stylesheet" href="assets/css/styles.css?v=20261231" />
+<link rel="stylesheet" href="assets/css/styles.css?v=20261232" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -91,10 +91,35 @@
 <header class="site-header" id="siteHeader">
   <div class="header-inner">
     <a href="#top" class="logo" aria-label="Jennifer Perrault — Retour en haut">Jennifer Perrault<span>.</span></a>
+    <!-- nav -->
+    <nav class="site-nav" id="siteNav" aria-label="Menu principal">
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false" aria-controls="nav-qui">Pour qui</button>
+        <p class="nav-label">Pour qui</p>
+        <div class="nav-sub" id="nav-qui">
+          <a href="/coaching-entrepreneur-tdah/">TDAH</a>
+          <a href="/coaching-entrepreneur-tsa/">TSA</a>
+          <a href="/coaching-entrepreneur-autdah-audhd/">AuTDAH (AuDHD)</a>
+          <a href="/coaching-entrepreneur-hpi/">HPI</a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false" aria-controls="nav-methode">Méthode</button>
+        <p class="nav-label">Méthode</p>
+        <div class="nav-sub" id="nav-methode">
+          <a href="/test-eq-i-intelligence-emotionnelle/">Test EQ-i 2.0</a>
+          <a href="/coaching-pratiques-narratives/">Coaching narratif</a>
+        </div>
+      </div>
+      <a href="/coaching-relation-a-soi-aux-autres/">Relation</a>
+      <a href="/#offres">Offres</a>
+    </nav>
+    <!-- /nav -->
     <a href="https://calendly.com/jennifer-perrault/coaching-offert-tes-reflexes-sous-pression" class="header-cta" target="_blank" rel="noopener">
       <span class="header-cta-full">Réserve ton call gratuit</span>
       <span aria-hidden="true">→</span>
     </a>
+    <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">Menu</button>
   </div>
 </header>
 
@@ -149,6 +174,44 @@
         <a href="/quiz/" class="btn btn-secondary">
           Faire le quiz — 3 min →
         </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============= SUJETS ============= -->
+  <section id="sujets" aria-labelledby="sujets-h2">
+    <div class="container">
+      <p class="eyebrow reveal">Plus précisément</p>
+      <h2 id="sujets-h2" class="section-title reveal">Entre par ce qui te <span>ressemble</span>.</h2>
+      <div class="topic-grid reveal">
+      <a class="topic-card" href="/coaching-entrepreneur-tdah/">
+        <h3>Entrepreneur·e TDAH</h3>
+        <p>Le devis prend dix minutes. Il traîne depuis trois semaines.</p>
+      </a>
+      <a class="topic-card" href="/coaching-entrepreneur-tsa/">
+        <h3>Entrepreneur·e TSA</h3>
+        <p>L’appel dure trente minutes. Il te prend la journée.</p>
+      </a>
+      <a class="topic-card" href="/coaching-entrepreneur-autdah-audhd/">
+        <h3>Entrepreneur·e AuTDAH</h3>
+        <p>Il te faut un cadre, et tu ne supportes pas les cadres.</p>
+      </a>
+      <a class="topic-card" href="/coaching-entrepreneur-hpi/">
+        <h3>Entrepreneur·e HPI</h3>
+        <p>Tu comprends vite. Alors tu fais tout.</p>
+      </a>
+      <a class="topic-card" href="/test-eq-i-intelligence-emotionnelle/">
+        <h3>Test EQ-i 2.0</h3>
+        <p>Quinze compétences, et ce qui se joue entre elles.</p>
+      </a>
+      <a class="topic-card" href="/coaching-pratiques-narratives/">
+        <h3>Coaching narratif</h3>
+        <p>« Tu ne finis jamais rien », et qui a dit ça ?</p>
+      </a>
+      <a class="topic-card" href="/coaching-relation-a-soi-aux-autres/">
+        <h3>Relation à soi, relation aux autres</h3>
+        <p>21 h 40, une cliente t’écrit. À qui tu réponds en premier ?</p>
+      </a>
       </div>
     </div>
   </section>
@@ -302,44 +365,6 @@
           Voir si ça colle — call gratuit →
         </a>
         <span class="micro">30 min · Sans engagement · Sans pitch déguisé</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============= SUJETS ============= -->
-  <section id="sujets" aria-labelledby="sujets-h2">
-    <div class="container">
-      <p class="eyebrow reveal">Pour aller plus loin</p>
-      <h2 id="sujets-h2" class="section-title reveal">Entre par ce qui te <span>ressemble</span>.</h2>
-      <div class="topic-grid reveal">
-      <a class="topic-card" href="/coaching-entrepreneur-tdah/">
-        <h3>Entrepreneur·e TDAH</h3>
-        <p>Le devis prend dix minutes. Il traîne depuis trois semaines.</p>
-      </a>
-      <a class="topic-card" href="/coaching-entrepreneur-tsa/">
-        <h3>Entrepreneur·e TSA</h3>
-        <p>L’appel dure trente minutes. Il te prend la journée.</p>
-      </a>
-      <a class="topic-card" href="/coaching-entrepreneur-autdah-audhd/">
-        <h3>Entrepreneur·e AuTDAH</h3>
-        <p>Il te faut un cadre, et tu ne supportes pas les cadres.</p>
-      </a>
-      <a class="topic-card" href="/coaching-entrepreneur-hpi/">
-        <h3>Entrepreneur·e HPI</h3>
-        <p>Tu comprends vite. Alors tu fais tout.</p>
-      </a>
-      <a class="topic-card" href="/test-eq-i-intelligence-emotionnelle/">
-        <h3>Test EQ-i 2.0</h3>
-        <p>Quinze compétences, et ce qui se joue entre elles.</p>
-      </a>
-      <a class="topic-card" href="/coaching-pratiques-narratives/">
-        <h3>Coaching narratif</h3>
-        <p>« Tu ne finis jamais rien », et qui a dit ça ?</p>
-      </a>
-      <a class="topic-card" href="/coaching-relation-a-soi-aux-autres/">
-        <h3>Relation à soi, relation aux autres</h3>
-        <p>21 h 40, une cliente t’écrit. À qui tu réponds en premier ?</p>
-      </a>
       </div>
     </div>
   </section>
@@ -621,6 +646,18 @@
 </main>
 
 <footer>
+  <!-- pages -->
+  <nav class="footer-pages" aria-label="Toutes les pages">
+    <a href="/coaching-entrepreneur-tdah/">Entrepreneur·e TDAH</a>
+    <a href="/coaching-entrepreneur-tsa/">Entrepreneur·e TSA</a>
+    <a href="/coaching-entrepreneur-autdah-audhd/">Entrepreneur·e AuTDAH</a>
+    <a href="/coaching-entrepreneur-hpi/">Entrepreneur·e HPI</a>
+    <a href="/test-eq-i-intelligence-emotionnelle/">Test EQ-i 2.0</a>
+    <a href="/coaching-pratiques-narratives/">Coaching narratif</a>
+    <a href="/coaching-relation-a-soi-aux-autres/">Relation à soi, relation aux autres</a>
+    <a href="/quiz/">Quiz : tes réflexes sous pression</a>
+  </nav>
+  <!-- /pages -->
   <div class="footer-inner">
     <div>© <span id="year">2026</span> Jennifer Perrault — Nahara Coaching</div>
     <div class="footer-links">
@@ -631,6 +668,6 @@
   </div>
 </footer>
 
-<script src="assets/js/main.js" defer></script>
+<script src="assets/js/main.js?v=20261232" defer></script>
 </body>
 </html>

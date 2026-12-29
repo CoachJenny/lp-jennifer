@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/assets/css/styles.css?v=20261231" />
+<link rel="stylesheet" href="/assets/css/styles.css?v=20261232" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -97,10 +97,35 @@
 <header class="site-header" id="siteHeader">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Jennifer Perrault — Accueil">Jennifer Perrault<span>.</span></a>
+    <!-- nav -->
+    <nav class="site-nav" id="siteNav" aria-label="Menu principal">
+      <div class="nav-group is-current">
+        <button type="button" class="nav-btn" aria-expanded="false" aria-controls="nav-qui">Pour qui</button>
+        <p class="nav-label">Pour qui</p>
+        <div class="nav-sub" id="nav-qui">
+          <a href="/coaching-entrepreneur-tdah/">TDAH</a>
+          <a href="/coaching-entrepreneur-tsa/">TSA</a>
+          <a href="/coaching-entrepreneur-autdah-audhd/">AuTDAH (AuDHD)</a>
+          <a href="/coaching-entrepreneur-hpi/" aria-current="page">HPI</a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false" aria-controls="nav-methode">Méthode</button>
+        <p class="nav-label">Méthode</p>
+        <div class="nav-sub" id="nav-methode">
+          <a href="/test-eq-i-intelligence-emotionnelle/">Test EQ-i 2.0</a>
+          <a href="/coaching-pratiques-narratives/">Coaching narratif</a>
+        </div>
+      </div>
+      <a href="/coaching-relation-a-soi-aux-autres/">Relation</a>
+      <a href="/#offres">Offres</a>
+    </nav>
+    <!-- /nav -->
     <a href="https://calendly.com/jennifer-perrault/coaching-offert-tes-reflexes-sous-pression" class="header-cta" target="_blank" rel="noopener" aria-label="Réserve ton call gratuit">
       <span class="header-cta-full">Réserve ton call gratuit</span>
       <span aria-hidden="true">→</span>
     </a>
+    <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">Menu</button>
   </div>
 </header>
 
@@ -210,6 +235,18 @@
 </main>
 
 <footer>
+  <!-- pages -->
+  <nav class="footer-pages" aria-label="Toutes les pages">
+    <a href="/coaching-entrepreneur-tdah/">Entrepreneur·e TDAH</a>
+    <a href="/coaching-entrepreneur-tsa/">Entrepreneur·e TSA</a>
+    <a href="/coaching-entrepreneur-autdah-audhd/">Entrepreneur·e AuTDAH</a>
+    <a href="/coaching-entrepreneur-hpi/" aria-current="page">Entrepreneur·e HPI</a>
+    <a href="/test-eq-i-intelligence-emotionnelle/">Test EQ-i 2.0</a>
+    <a href="/coaching-pratiques-narratives/">Coaching narratif</a>
+    <a href="/coaching-relation-a-soi-aux-autres/">Relation à soi, relation aux autres</a>
+    <a href="/quiz/">Quiz : tes réflexes sous pression</a>
+  </nav>
+  <!-- /pages -->
   <div class="footer-inner">
     <div>© <span id="year">2026</span> Jennifer Perrault — Nahara Coaching</div>
     <div class="footer-links">
@@ -220,6 +257,6 @@
   </div>
 </footer>
 
-<script src="/assets/js/main.js" defer></script>
+<script src="/assets/js/main.js?v=20261232" defer></script>
 </body>
 </html>
