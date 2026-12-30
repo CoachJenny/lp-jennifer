@@ -1214,9 +1214,11 @@ footer {
 .hero-links a:hover { color: var(--white); }
 .article-body h2[id] { scroll-margin-top: 5.5rem; }
 
-.certifs { list-style: none; margin: 1.75rem 0 1.1rem; padding: 1rem 0; display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; gap: 1rem 1.5rem; border-top: 1px solid var(--white15); border-bottom: 1px solid var(--white15); }
+.certifs { list-style: none; margin: 1.75rem 0 1.25rem; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.75rem; }
 .certifs li { margin: 0; padding: 0; }
 .certifs li::before { content: none; }
-.certifs strong { display: block; font-family: inherit; font-size: 15px; font-weight: 600; line-height: 1.4; color: var(--white); }
-.certifs span { display: block; font-size: 13px; line-height: 1.45; color: rgba(255, 255, 255, 0.72); }
-@media (max-width: 640px) { .certifs { grid-template-columns: 1fr 1fr; justify-content: stretch; gap: 0.9rem 1rem; } }
+.certif-logo { display: flex; align-items: center; justify-content: center; height: 68px; padding: 0 12px; background: #fff; border-radius: 8px; }
+.certif-logo img { display: block; width: auto; height: auto; max-width: 100%; max-height: 46px; }
+.certif-hec { background: rgb(0, 56, 101); }
+.certif-txt { display: block; margin-top: 0.5rem; font-size: 13px; line-height: 1.4; text-align: center; color: rgba(255, 255, 255, 0.78); }
+@media (max-width: 640px) { .certifs { grid-template-columns: repeat(6, 1fr); gap: 0.9rem 0.6rem; } .certifs li { grid-column: span 2; } .certifs li:nth-child(4) { grid-column: 2 / span 2; } .certif-logo { height: 60px; padding: 0 9px; } .certif-logo img { max-height: 40px; } .certif-txt { font-size: 12px; } }
