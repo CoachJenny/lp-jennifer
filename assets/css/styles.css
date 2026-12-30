@@ -1043,6 +1043,8 @@ footer {
   margin: 3.5rem 0 1.1rem;
 }
 .article-body > p, .article-about p { margin-bottom: 1.1rem; }
+.article-body h3 { margin: 2.1rem 0 0.7rem; color: var(--white); }
+.article-about + p { margin-top: 1.75rem; }
 .article-body strong { color: var(--white); font-weight: 600; }
 .article-body a:not(.btn) {
   color: #C9B0EA;
