@@ -1214,7 +1214,7 @@ footer {
 .hero-links a:hover { color: var(--white); }
 .article-body h2[id] { scroll-margin-top: 5.5rem; }
 
-.certifs { list-style: none; margin: 1.75rem 0 1.1rem; padding: 1rem 0; display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 1rem 1.5rem; border-top: 1px solid var(--white15); border-bottom: 1px solid var(--white15); }
+.certifs { list-style: none; margin: 1.75rem 0 1.1rem; padding: 1rem 0; display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; gap: 1rem 1.5rem; border-top: 1px solid var(--white15); border-bottom: 1px solid var(--white15); }
 .certifs li { margin: 0; padding: 0; }
 .certifs li::before { content: none; }
 .certifs strong { display: block; font-family: inherit; font-size: 15px; font-weight: 600; line-height: 1.4; color: var(--white); }
