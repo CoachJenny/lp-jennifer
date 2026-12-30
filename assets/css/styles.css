@@ -138,7 +138,7 @@ section { padding: 5rem 0; position: relative; z-index: 1; }
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  padding: 1.1rem 1.5rem;
+  padding: 0.7rem 1.5rem;
   max-width: 980px;
   margin: 0 auto;
 }
@@ -150,7 +150,11 @@ section { padding: 5rem 0; position: relative; z-index: 1; }
   letter-spacing: 0.02em;
   opacity: 0.95;
 }
-.logo span { color: var(--coral); }
+.logo { display: inline-flex; align-items: center; gap: 0.65rem; }
+.logo-mark { height: 46px; width: auto; flex: none; }
+.logo .logo-name span { color: var(--coral); }
+.footer-logo { display: block; width: 132px; margin: 0 auto 2rem; }
+.footer-logo img { display: block; width: 100%; height: auto; }
 .header-cta {
   font-family: 'Playfair Display', serif;
   font-size: 13px;
