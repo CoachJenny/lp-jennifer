@@ -18,7 +18,7 @@ const INTERFACE = {
   section_attention: 'Ce qui mérite attention',
   cta_title: 'Cette lucarne éclaire ta stratégie actuelle.',
   cta_text_html: "Elle est utile, mais elle te coûte cher quelque part.<br><br>Tu aimerais faire bouger ces lignes ? En 30 minutes, on peut déjà identifier le levier pour mieux respirer dans ton business.<br><br>Réserve ton créneau. C'est offert, c'est direct, et ça pourrait bien être le point de bascule dont tu as besoin.",
-  cta_button: 'Réserver un appel découverte →',
+  cta_button: 'Parlons de ta situation →',
   download_button: '↓ Télécharger mes résultats',
   restart_button: 'Recommencer',
   calendly_url: 'https://calendly.com/jennifer-perrault/coaching-offert-tes-reflexes-sous-pression'
