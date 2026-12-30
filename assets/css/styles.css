@@ -1209,9 +1209,15 @@ footer {
 }
 
 /* À propos : certifications en haut de page */
-.hero-badges { margin: 1.5rem 0 1rem; }
-.hero-badges .badge { font-size: 13px; color: rgba(255, 255, 255, 0.86); }
 .hero-links { display: flex; flex-wrap: wrap; gap: 0.4rem 1.5rem; margin-bottom: 1.75rem; font-size: 15px; }
 .hero-links a { color: #C9B0EA; text-decoration: underline; text-underline-offset: 3px; padding: 0.3rem 0; }
 .hero-links a:hover { color: var(--white); }
 .article-body h2[id] { scroll-margin-top: 5.5rem; }
+
+.certifs { list-style: none; margin: 1.75rem 0 1.25rem; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+.certifs li { margin: 0; padding: 1.1rem 1.2rem; background: linear-gradient(135deg, rgba(107, 63, 160, 0.34), rgba(107, 63, 160, 0.1)); border: 1px solid rgba(201, 176, 234, 0.4); border-radius: var(--radius-sm); }
+.certifs li::before { content: none; }
+.certifs strong { display: block; font-family: 'Playfair Display', serif; font-size: 1.4rem; font-weight: 700; line-height: 1.2; color: #FFD66B; }
+.certifs span { display: block; margin-top: 0.35rem; font-size: 15px; line-height: 1.45; color: rgba(255, 255, 255, 0.88); }
+.certifs .certifs-large { grid-column: 1 / -1; }
+@media (max-width: 480px) { .certifs { gap: 0.6rem; } .certifs li { padding: 0.9rem; } .certifs strong { font-size: 1.15rem; } .certifs span { font-size: 14px; } }
