@@ -95,7 +95,7 @@ section { padding: 5rem 0; position: relative; z-index: 1; }
   font-weight: 500;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--coral);
+  color: #B794E0;
   margin-bottom: 1rem;
   display: inline-block;
 }
@@ -190,8 +190,8 @@ section { padding: 5rem 0; position: relative; z-index: 1; }
 .btn-primary:hover { transform: translateY(-2px); box-shadow: var(--shadow-cta); }
 .btn-secondary {
   background: transparent;
-  color: var(--coral);
-  border: 1px solid rgba(107, 63, 160, 0.4);
+  color: #C9B0EA;
+  border: 1px solid var(--coral-light);
 }
 .btn-secondary:hover {
   background: rgba(107, 63, 160, 0.1);
